@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "pmp-airflow-1",
+      "n": "wSAYsq-q23JBsb6AAkDrFrQrqUu80bgSX6ePI_g-wofEQpNgbvUOuVGfp3NFCmC4uBYPL9Va6R1OhUf46jKBmUkCFpn08-QzWwqj-Z5S2Fqnx66ywvq9c4yZMf4L-r9d2lYxiS2V9DLGLm_EK0dYkC1ccyBD9MMjuPlSDncOCNYd3AsMWo2rE7g3rUg8YMS4-nvyxEOdTjBh7NmSUY8pfD8Xm-P-Dr0jnRkRwnAl7HvGlOpL967H_ClWkC38n2-RhYR1oTaI7BJCIGz6p-gdbw92aTg6hqdAiKW1ALtjZp0aaxpJS_bkLZVDE6PXT1h-D7cxZ_adjZBi-y5BcokJvQ",
+      "e": "AQAB"
+    }
+  ]
+}
